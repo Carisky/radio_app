@@ -1,0 +1,30 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Manrope', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top center, rgba(124, 92, 255, 0.3), transparent 28%),
+    radial-gradient(circle at 25% 18%, rgba(0, 212, 138, 0.12), transparent 22%),
+    linear-gradient(180deg, #12121b, #07070d 52%);
+  color: #f7f8ff;
+  user-select: none;
+}
